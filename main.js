@@ -18,7 +18,7 @@ getQuestions();
 
 async function getQuestions() {
   try {
-    const response = await fetch("/html_questions.json");
+    const response = await fetch("https://eslamradwan1.github.io/Quiz-App/html_questions.json");
     const questions = await response.json();
     const questionsCount = questions.length;
 
